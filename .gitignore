@@ -1,0 +1,61 @@
+**.gitignore**
+
+```text
+# Ambientes Virtuais (baseado na sua estrutura de pastas)
+.venv/
+.ven/
+venv/
+env/
+
+# Arquivos compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Banco de dados local do Django (Nunca versione o banco local!)
+db.sqlite3
+db.sqlite3-journal
+
+# Arquivos de mídia e uploads locais
+media/
+
+# Variáveis de ambiente
+.env
+.env.local
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+
+# Configurações de IDEs (VS Code, PyCharm)
+.vscode/
+.idea/
+*.swp
+
+
+# Ambientes Virtuais
+.venv/
+.ven/
+venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Banco de dados SQLite
+db.sqlite3
+db.sqlite3-journal
+
+# Configurações de IDEs
+.vscode/
+.idea/
+
+
+.venv/
+.ven/
+__pycache__/
+*.pyc
+db.sqlite3
+.vscode/
+.idea/
